@@ -1,4 +1,4 @@
-# AI Research Assistant for Finding Papers, Journals and Conferences
+# AI Powered Research Assistant for Finding Papers, Journals and Conferences
 
 An AI assistant that helps students and researchers find relevant papers, answer questions
 from those papers with page-level citations, check whether a journal is Scopus-indexed, and
